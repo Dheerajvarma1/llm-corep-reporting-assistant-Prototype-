@@ -69,12 +69,12 @@ If a regulatory concept is not present in the mapping file, the system refuses t
 
 ```mermaid
 graph TD;
-    A[User Question] --> B[Intent Classification];
-    B --> C[Regulatory Text Retrieval (RAG)];
-    C --> D[Concept Identification];
-    D --> E[COREP Mapping Lookup (if applicable)];
-    E --> F[Structured Output];
-    F --> G[Human-Readable Table & Explanation];
+    A["User Question"] --> B["Intent Classification"];
+    B --> C["Regulatory Text Retrieval (RAG)"];
+    C --> D["Concept Identification"];
+    D --> E["COREP Mapping Lookup (if applicable)"];
+    E --> F["Structured Output"];
+    F --> G["Human-Readable Table & Explanation"];
 ```
 
 ## Repository Structure
