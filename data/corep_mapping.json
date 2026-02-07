@@ -1,0 +1,9 @@
+{
+  "CET1": {
+    "label": "Common Equity Tier 1 capital",
+    "template": "C 01.00",
+    "row": "0010",
+    "column": "010",
+    "source": "COREP Annex I – Commission Implementing Regulation (EU) 2024/8389"
+  }
+}

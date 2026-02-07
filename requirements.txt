@@ -1,0 +1,7 @@
+ollama
+pdfplumber
+sentence-transformers
+faiss-cpu
+pydantic
+tabulate
+numpy

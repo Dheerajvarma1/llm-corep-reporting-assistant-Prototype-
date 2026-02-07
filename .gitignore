@@ -1,0 +1,54 @@
+# ----------------------------
+# Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ----------------------------
+# Large / Generated Data
+# ----------------------------
+data/vectorstore/
+data/embeddings/
+*.faiss
+*.index
+
+# ----------------------------
+# Model caches
+# ----------------------------
+.cache/
+.cache/
+.cache/huggingface/
+.cache/torch/
+
+# ----------------------------
+# Ollama / LLM runtime artifacts
+# ----------------------------
+ollama/
+*.log
+
+# ----------------------------
+# PDFs & Excels (optional)
+# ----------------------------
+# If PDFs are large and publicly available, you may want to ignore them
+# and mention download instructions in README instead
+# Uncomment if needed:
+# data/pdfs/
+
+# ----------------------------
+# Windows
+# ----------------------------
+*.lnk
